@@ -35,6 +35,9 @@ export interface ExecOptions {
 
   /** optional. Listeners for output. Callback functions that will be called on these events */
   listeners?: ExecListeners
+
+  /** cool JSDoc */
+  signal?: AbortSignal 
 }
 
 /**
